@@ -1,5 +1,8 @@
 # PhyStack Web App Template (React)
 
+[![CI](https://github.com/phystack/template-web-react/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phystack/template-web-react/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Starter for a **web app** — a public, browser-delivered PhyStack app that runs on a
 visitor's phone. Unlike a screen app there is no device and no secret on the client:
 the app establishes a scoped PhyHub session from a one-time claim code delivered in
