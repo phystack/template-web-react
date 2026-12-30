@@ -2,6 +2,7 @@
   "name": "phystack-template-web-react",
   "version": "0.1.0",
   "description": "PhyStack Web App Template (React)",
+  "license": "MIT",
   "private": true,
   "application-type": "web",
   "homepage": "./",
